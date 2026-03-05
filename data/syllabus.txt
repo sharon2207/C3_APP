@@ -1,0 +1,34 @@
+Christ University Master of Computer Applications (MCA) Syllabus Overview
+
+Program Overview:
+The MCA program at Christ University is a two-year postgraduate course designed to bridge the gap between theoretical computer science and practical applications.
+
+Core Subjects:
+- Data Structures and Algorithms
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Organization and Architecture
+- Problem Solving Techniques using C
+- Java Programming
+- Python Programming
+- Data Communication and Computer Networks
+
+Advanced & Specialized Topics:
+- Web Technologies
+- Cloud Computing
+- Mobile Application Development (Android)
+- Machine Learning (ML)
+- Artificial Intelligence (AI)
+- Big Data Analytics
+- Generative AI
+
+Specializations:
+The program offers various specializations to provide in-depth knowledge in fields like Data Analytics, AI, IoT, Server-Side Programming, and Embedded Systems.
+
+Educational Objectives:
+1. To prepare students for challenging opportunities in the IT industry.
+2. To develop ethical and value-driven IT professionals.
+3. To encourage lifelong learning and professional ethics.
+
+Eligibility:
+Bachelor's degree with 50% aggregate. Mathematics/Computer Science at Pre-University or Degree level is required.
